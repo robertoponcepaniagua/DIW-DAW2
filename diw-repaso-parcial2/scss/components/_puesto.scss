@@ -1,0 +1,47 @@
+// _puesto.scss — la tarjeta de cada puesto. Está escrita en BEM con SASS: fíjate en cómo se anida con &__
+// (te servirá de 👀 ejemplo para el bloque 3). Lo visual ya está hecho; tú le pones el flex.
+//
+// ✍️ BLOQUE 2b · La tarjeta con Flexbox (apartados 5.3 y 5.4 de la UD4)
+//   · .puesto: flex en columna (la imagen arriba, el cuerpo debajo)
+//   · .puesto__cuerpo: TAMBIÉN flex en columna, y que crezca para llenar la tarjeta (flex: 1)
+//   · .puesto__boton: siempre al fondo, aunque el texto sea corto (margin-top: auto)
+//   Así, en una fila de tarjetas con textos de distinta longitud, todos los botones quedan a la misma altura.
+//
+// Comprueba: docker compose run --rm web npm run comprobar 2 · mira la fila: ¿los botones están alineados?
+@use "../tokens" as *;
+
+.puesto {
+  overflow: hidden;
+  border-radius: $radius-md;
+  background: $color-superficie;
+  // ✍️ 2b · Escribe aquí el flex de la tarjeta
+
+  &__imagen {
+    width: 100%;
+  }
+
+  &__cuerpo {
+    padding: $space-md;
+    // ✍️ 2b · Escribe aquí el flex del cuerpo
+  }
+
+  &__titulo {
+    margin: 0 0 $space-sm;
+    font-size: 1.125rem;
+  }
+
+  &__texto {
+    margin: 0 0 $space-md;
+    color: $color-suave;
+  }
+
+  &__boton {
+    align-self: flex-start;
+    padding: $space-sm $space-md;
+    border-radius: $radius-md;
+    color: $color-sobre-marca;
+    background: $color-marca;
+    text-decoration: none;
+    // ✍️ 2b · Escribe aquí lo que lo manda al fondo
+  }
+}

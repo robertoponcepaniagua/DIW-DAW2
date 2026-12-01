@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Visítanos · Mercado La Plaza</title>
+    <link rel="stylesheet" href="/src/tailwind.css" />
+  </head>
+  <!-- ✍️ BLOQUE 4 · Esta página va SOLO con Tailwind (src/tailwind.css): no tiene SASS ni CSS propio.
+       Ponle clases de utilidad, usando los colores del @theme (plaza, toldo, crema, tinta) y nada de valores sueltos:
+         1. <body>: el fondo crema y el texto tinta.
+         2. <main>: centrado, con un ancho máximo (max-w-3xl mx-auto) y con aire alrededor (p-4).
+         3. <section>: una caja blanca (bg-white) con el radio del tema (rounded-caja), relleno (p-6) y sombra (shadow).
+         4. <h1>: grande (text-3xl), en negrita (font-bold) y del color plaza.
+         5. El <div> que tiene «Horario» y «Cómo llegar»: una columna en el móvil y DOS desde md
+            (grid, gap-6 y md:grid-cols-2). Mobile-first: nada de max-md: ni de media queries.
+         6. El enlace del final, como un botón: fondo toldo, texto blanco, relleno (px-4 py-2), redondeado (rounded-lg),
+            inline-block, y que cambie de fondo al pasar el ratón (hover:bg-plaza).
+       Sin corchetes (p-[13px], bg-[#…]) y sin style="": si te falta un color, se añade al @theme.
+       ➕ Opcional: añade --color-oliva al @theme y úsalo en el hover del botón (hover:bg-oliva). -->
+  <body>
+    <main>
+      <section aria-labelledby="titulo">
+        <h1 id="titulo">Visítanos</h1>
+        <p>Estamos en el centro del barrio, junto a la parada del autobús y con aparcamiento para bicis en la puerta.</p>
+
+        <div>
+          <div>
+            <h2>Horario</h2>
+            <ul>
+              <li>De lunes a viernes, de 8:00 a 14:30</li>
+              <li>Sábados, de 8:00 a 15:00</li>
+              <li>Domingos y festivos, cerrado</li>
+            </ul>
+          </div>
+          <div>
+            <h2>Cómo llegar</h2>
+            <p>Autobuses 3 y 12, parada «Plaza de Abastos». En coche, el aparcamiento de la calle Ancha es gratis la
+              primera hora si compras en el mercado.</p>
+          </div>
+        </div>
+
+        <!-- ✍️ SIN MIRAR 4 · El enunciado está en la web («Ahora sin mirar» del bloque 4). -->
+        <h2>Qué vas a encontrar</h2>
+        <ul>
+          <li>Fruta y verdura de la vega</li>
+          <li>Pescado de la lonja</li>
+          <li>Pan y dulces de horno</li>
+          <li>Quesos y embutidos</li>
+        </ul>
+
+        <a href="/">Volver a los puestos</a>
+      </section>
+    </main>
+  </body>
+</html>

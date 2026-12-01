@@ -1,0 +1,19 @@
+{
+  "name": "diw-repaso-parcial2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DIW · Repaso para el Parcial 2 (UD4–UD6): Mercado La Plaza",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "comprobar": "node comprobador/comprobar.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "@tailwindcss/vite": "4.3.3",
+    "happy-dom": "21.0.4",
+    "sass": "1.106.1",
+    "tailwindcss": "4.3.3",
+    "vite": "8.3.5"
+  }
+}

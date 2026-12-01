@@ -1,0 +1,42 @@
+// _cabecera.scss — 👀 EJEMPLO RESUELTO (no se toca). Mobile-first con flex y una media query:
+// en el móvil, el logo encima del menú; desde $bp-md, en fila y separados.
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.cabecera {
+  display: flex;
+  flex-direction: column; // móvil: uno debajo de otro
+  align-items: flex-start;
+  gap: $space-sm;
+  padding: $space-md;
+  background: $color-marca;
+  color: $color-sobre-marca;
+
+  @media (min-width: $bp-md) {
+    flex-direction: row; // ahora el eje principal es horizontal…
+    justify-content: space-between; // …y lo que sobra va ENTRE el logo y el menú
+    align-items: center;
+  }
+
+  &__logo {
+    display: block;
+    color: inherit;
+  }
+
+  &__marca {
+    display: block;
+    width: 12rem;
+    height: auto;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap; // si no caben, bajan de línea: nada de scroll horizontal
+    gap: $space-md;
+  }
+
+  &__enlace {
+    color: inherit;
+    font-weight: 600;
+  }
+}

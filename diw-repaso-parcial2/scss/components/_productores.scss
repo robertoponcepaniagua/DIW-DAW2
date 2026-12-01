@@ -1,0 +1,26 @@
+// _productores.scss — ✍️ SIN MIRAR 2 · La rejilla de productores y cada productor en fila.
+// El enunciado está en la web («Ahora sin mirar» del bloque 2).
+@use "../tokens" as *;
+
+.productores {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  // ✍️ SIN MIRAR 2 · Escribe aquí
+}
+
+.productor {
+  padding: $space-sm;
+  border-radius: $radius-md;
+  background: $color-superficie;
+  // ✍️ SIN MIRAR 2 · Escribe aquí
+
+  &__foto {
+    border-radius: $radius-md;
+    // ✍️ SIN MIRAR 2 · Escribe aquí
+  }
+
+  &__texto {
+    margin: 0;
+  }
+}

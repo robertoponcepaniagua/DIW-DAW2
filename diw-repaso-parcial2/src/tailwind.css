@@ -1,0 +1,15 @@
+/* tailwind.css — 👀 la hoja de la página «Visítanos» (solo Tailwind, sin SASS). Vite la compila con su plugin.
+   El @theme ya está hecho: cada variable crea sus clases (apartado 4.6 de la UD5).
+     --color-plaza  → bg-plaza, text-plaza, border-plaza…      --color-toldo → bg-toldo, text-toldo…
+     --color-crema  → bg-crema…                                 --color-tinta → text-tinta…
+     --radius-caja  → rounded-caja
+   ➕ Opcional (bloque 4): añade aquí un color más, --color-oliva: #5b6b1f, y úsalo en el botón al pasar el ratón. */
+@import "tailwindcss";
+
+@theme {
+  --color-plaza: #2f6b3a;
+  --color-toldo: #c75f12;
+  --color-crema: #fbf6ec;
+  --color-tinta: #222;
+  --radius-caja: 1rem;
+}

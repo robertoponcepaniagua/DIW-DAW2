@@ -1,0 +1,48 @@
+// _portada.scss — 👀 ya está hecho. La foto grande de arriba y el aviso de «abierto hoy».
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.portada {
+  display: block;
+  margin-bottom: $space-md;
+
+  img {
+    width: 100%;
+    border-radius: $radius-lg;
+  }
+}
+
+.abierto {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  color: $color-marca;
+  font-weight: 600;
+
+  &__icono {
+    width: 1.5rem;
+    height: 1.5rem;
+    flex: none;
+  }
+}
+
+// La foto del mostrador (bloque 5, «sin mirar»): el estilo ya está hecho
+.interior {
+  width: 100%;
+  border-radius: $radius-lg;
+
+  @media (min-width: $bp-md) {
+    width: 50%;
+  }
+}
+
+// El enlace de «Volver arriba» del pie
+.arriba {
+  display: inline-flex;
+  color: $color-marca;
+
+  &__icono {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}

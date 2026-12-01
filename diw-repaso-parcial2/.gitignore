@@ -1,0 +1,61 @@
+# =========================
+# Dependencias
+# =========================
+node_modules/
+
+# =========================
+# Compilación y caché
+# =========================
+dist/
+build/
+.vite/
+.cache/
+.sass-cache/
+*.css.map
+
+# =========================
+# Variables de entorno
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Editores e IDE
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.temp
+*.bak
+*~
+
+# =========================
+# Pruebas y cobertura
+# =========================
+coverage/
+.nyc_output/

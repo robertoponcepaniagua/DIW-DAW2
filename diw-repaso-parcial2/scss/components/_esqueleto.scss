@@ -1,0 +1,36 @@
+// _esqueleto.scss — ✍️ BLOQUE 1 · El esqueleto de la página con grid-template-areas (apartado 6.2 de la UD4).
+//
+// .plaza es la caja que envuelve toda la página. Sus cuatro hijos: .cabecera, .principal, .lateral y .pie.
+//
+//   Móvil (sin media query): UNA columna, en este orden de arriba abajo:
+//       cabecera / lateral / principal / pie
+//     (la oferta del día va arriba en el móvil, aunque en el HTML esté después del principal: manda el mapa)
+//
+//   Desde $bp-md (@media (min-width: $bp-md) { … }, dentro de .plaza): DOS columnas.
+//       la cabecera ocupa las dos · debajo, el principal a la izquierda y el lateral a la derecha · el pie ocupa las dos
+//     y las columnas miden «lo que sobre» y 18rem: grid-template-columns
+//
+//   Cada uno de los cuatro hijos dice en qué área va con grid-area.
+//
+//   ➕ Opcional: desde $bp-lg, que la página no pase de 75rem y quede centrada (max-width y margin-inline).
+//
+// Comprueba: docker compose run --rm web npm run comprobar 1 · y en el navegador, estrecha y ensancha la ventana.
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.plaza {
+  min-height: 100dvh;
+  // ✍️ 1 · Escribe aquí el grid y el mapa del móvil, y debajo la media query con el mapa de dos columnas
+}
+
+.principal {
+  padding: $space-md;
+  // ✍️ 1 · su grid-area
+}
+
+.lateral {
+  padding: $space-md;
+  // ✍️ 1 · su grid-area
+}
+
+// ✍️ 1 · y la grid-area de .cabecera y de .pie (aquí mismo: una regla para cada uno)

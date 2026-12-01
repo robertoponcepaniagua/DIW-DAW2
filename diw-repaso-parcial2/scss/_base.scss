@@ -1,0 +1,28 @@
+// _base.scss — 👀 ya está hecho
+@use "tokens" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box; // paso 1 de cualquier proyecto (apartado 4.1 de la UD4)
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: $color-texto;
+  background: $color-fondo;
+}
+
+img {
+  display: block;
+  max-width: 100%; // ninguna imagen más ancha que su caja
+  height: auto; // y sin deformarse: la altura sale de la proporción de width y height
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}

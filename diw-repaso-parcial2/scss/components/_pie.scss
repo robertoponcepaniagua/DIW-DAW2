@@ -1,0 +1,10 @@
+// _pie.scss — ✍️ SIN MIRAR 1 · El pie con grid-template-areas. El enunciado está en la web («Ahora sin mirar» del bloque 1).
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.pie {
+  padding: $space-md;
+  color: $color-suave;
+  font-size: 0.875rem;
+  // ✍️ SIN MIRAR 1 · Escribe aquí
+}

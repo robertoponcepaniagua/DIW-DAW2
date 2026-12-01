@@ -1,0 +1,19 @@
+// _puestos.scss — ✍️ BLOQUE 2a · La rejilla de los puestos, SIN media queries (apartado 6.1 de la UD4).
+//
+// .puestos es la lista (<ul>) de los seis puestos. Tiene que ser un grid que ponga tantas columnas como quepan:
+//   · cada columna, de 15rem como mínimo, y repartiendo lo que sobre entre todas: repeat(auto-fit, minmax(…, 1fr))
+//   · con un hueco entre tarjetas de $space-lg: gap
+//   · ni una media query en este fichero: auto-fit ya decide cuántas caben
+//
+//   ➕ Opcional: que en un móvil muy estrecho (menos de 15rem) la columna no se salga de la pantalla:
+//      el mínimo pasa a ser min(15rem, 100%)
+//
+// Comprueba: docker compose run --rm web npm run comprobar 2 · ensancha la ventana: 1, 2, 3 columnas…
+@use "../tokens" as *;
+
+.puestos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  // ✍️ 2a · Escribe aquí la rejilla (tres líneas)
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mercado La Plaza · Producto fresco del barrio</title>
+    <link rel="stylesheet" href="/scss/main.scss" />
+  </head>
+  <body>
+    <div class="plaza">
+      <header class="cabecera">
+        <a class="cabecera__logo" href="/">
+          <!-- ✍️ 5c · El logo SÍ dice algo: es el nombre del mercado, y además es el único contenido del enlace.
+               Ponle role="img" y, como PRIMER hijo, un <title> con el nombre. ➕ Opcional: dale un id al <title>
+               y enlázalo desde el <svg> con aria-labelledby. -->
+          <svg class="cabecera__marca" viewBox="0 0 240 56" width="240" height="56">
+            <path d="M4 22h48l-4 10H8z" fill="#fff" />
+            <path d="M8 18h40l4 4H4z" fill="#e07a1f" />
+            <rect x="10" y="32" width="36" height="18" rx="2" fill="#fff" />
+            <text x="62" y="36" fill="#fff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">La Plaza</text>
+          </svg>
+        </a>
+        <nav class="cabecera__nav" aria-label="Principal">
+          <a class="cabecera__enlace" href="#puestos">Puestos</a>
+          <a class="cabecera__enlace" href="#oferta">La oferta del día</a>
+          <a class="cabecera__enlace" href="/visitanos.html">Visítanos</a>
+        </nav>
+      </header>
+
+      <main class="principal">
+        <!-- ✍️ 5a · La foto de la plaza está mal: se baja la de 1440 px en todos los móviles, solo en JPG, sin width ni
+               height y con un alt que no dice nada. Cámbiala por un <picture class="portada"> con:
+               - un <source> AVIF y otro WebP (en ese orden), cada uno con su type, su srcset (480w, 960w y 1440w) y sizes:
+                 la foto ocupa todo el ancho en el móvil y más o menos el 70 % de la pantalla desde 48rem;
+               - el <img> de respaldo en JPG (el de 960), con width y height (el original mide 1440 × 720)
+                 y un alt que diga lo que se ve. Las imágenes ya están en public/img/ (se piden como /img/…).
+               ⚠️ Es la primera imagen de la página: nada de loading="lazy" en ella. -->
+        <img src="/img/plaza-1440.jpg" alt="imagen" />
+
+        <h1>Producto fresco, a dos calles de tu casa</h1>
+        <p>Treinta puestos de toda la vida bajo el mismo techo: fruta de la vega, pescado de la lonja de esta mañana y el
+          pan que sale del horno a las siete.</p>
+        <!-- ✍️ 5b · El reloj es solo adorno: el texto de al lado ya lo dice todo. Que el lector de pantalla lo salte. -->
+        <p class="abierto">
+          <svg class="abierto__icono" viewBox="0 0 24 24" width="24" height="24">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          Abierto hoy de 8:00 a 14:30
+        </p>
+
+        <h2 id="puestos">Los puestos</h2>
+        <!-- 👀 Las fotos de los puestos ya están bien: width y height (la proporción real, 400 × 300), loading="lazy"
+             (están más abajo, no hace falta bajarlas al entrar) y un alt que dice lo que se ve, sin «foto de…». -->
+        <ul class="puestos">
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/fruteria.jpg" width="400" height="300" loading="lazy"
+              alt="Naranjas, mandarinas y caquis amontonados en el mostrador" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Frutería Rosa</h3>
+              <p class="puesto__texto">Fruta de temporada de la vega.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/pescaderia.jpg" width="400" height="300" loading="lazy"
+              alt="Doradas y sardinas sobre hielo picado" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Pescadería El Puerto</h3>
+              <p class="puesto__texto">Pescado de la lonja de esta mañana. Te lo limpiamos y te lo preparamos para la
+                plancha, para el horno o para guisar, como lo vayas a cocinar.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/queseria.jpg" width="400" height="300" loading="lazy"
+              alt="Quesos curados y tiernos de la sierra, enteros y en cuñas" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Quesos Martín</h3>
+              <p class="puesto__texto">Quesos de cabra y oveja de la sierra.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/panaderia.jpg" width="400" height="300" loading="lazy"
+              alt="Hogazas y bollos recién horneados en cestas de mimbre" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Panadería La Espiga</h3>
+              <p class="puesto__texto">Pan de masa madre y bollería de horno de leña, todos los días desde las siete
+                de la mañana.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/carniceria.jpg" width="400" height="300" loading="lazy"
+              alt="Filetes y chuletas en bandejas detrás del cristal" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Carnicería Hermanos Vela</h3>
+              <p class="puesto__texto">Carne de la comarca.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+          <li class="puesto">
+            <img class="puesto__imagen" src="/img/encurtidos.jpg" width="400" height="300" loading="lazy"
+              alt="Aceitunas aliñadas de varias clases en cubos de madera" />
+            <div class="puesto__cuerpo">
+              <h3 class="puesto__titulo">Encurtidos Lola</h3>
+              <p class="puesto__texto">Aceitunas, pepinillos y banderillas aliñadas en casa.</p>
+              <a class="puesto__boton" href="#">Ver el puesto</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- ✍️ SIN MIRAR 2 · Esta lista va en scss/components/_productores.scss (las clases ya están puestas). -->
+        <h2>Productores de la semana</h2>
+        <ul class="productores">
+          <li class="productor">
+            <img class="productor__foto" src="/img/fruteria.jpg" width="400" height="300" loading="lazy" alt="" />
+            <p class="productor__texto"><strong>Huerta Los Álamos</strong> trae tomate de colgar y pimientos de la vega.</p>
+          </li>
+          <li class="productor">
+            <img class="productor__foto" src="/img/queseria.jpg" width="400" height="300" loading="lazy" alt="" />
+            <p class="productor__texto"><strong>Cabras de la Sierra</strong> trae queso fresco y requesón.</p>
+          </li>
+          <li class="productor">
+            <img class="productor__foto" src="/img/panaderia.jpg" width="400" height="300" loading="lazy" alt="" />
+            <p class="productor__texto"><strong>Molino Viejo</strong> trae harina de espelta molida a la piedra.</p>
+          </li>
+        </ul>
+
+        <!-- ✍️ SIN MIRAR 5 · La foto del mostrador (el enunciado está en la web, en «Ahora sin mirar» del bloque 5). -->
+        <h2>Por dentro</h2>
+        <img class="interior" src="/img/mostrador-1080.jpg" alt="" />
+      </main>
+
+      <aside class="lateral" aria-labelledby="oferta">
+        <h2 id="oferta">La oferta del día</h2>
+        <!-- ✍️ 3 · Pon las clases BEM a las dos ofertas: el bloque es «oferta» y sus elementos se llaman
+             titulo, texto, precio y boton. La segunda es la DESTACADA: lleva además el modificador «destacada». -->
+        <article>
+          <h3>Naranjas de la vega</h3>
+          <p>Para zumo, recogidas ayer.</p>
+          <p>5 kg por 6 €</p>
+          <a href="#">Lo quiero</a>
+        </article>
+        <article>
+          <h3>Cesta de temporada</h3>
+          <p>Fruta, verdura y un queso tierno, para toda la semana.</p>
+          <p>18 €</p>
+          <a href="#">Lo quiero</a>
+        </article>
+        <!-- ✍️ SIN MIRAR 3 · El cartel del festivo (el enunciado está en la web, en «Ahora sin mirar» del bloque 3). -->
+        <div>
+          <h3>Martes 8, festivo</h3>
+          <p>Abrimos de 9:00 a 13:00, solo con los puestos de fruta y pan.</p>
+        </div>
+      </aside>
+
+      <!-- ✍️ SIN MIRAR 1 (en _pie.scss) y ✍️ SIN MIRAR 5 (el icono de «Volver arriba»): los enunciados están en la web. -->
+      <footer class="pie">
+        <p class="pie__contacto">Plaza de Abastos, s/n · 950 000 000</p>
+        <p class="pie__horario">De lunes a sábado, de 8:00 a 14:30</p>
+        <p class="pie__redes">
+          <a class="arriba" href="#">
+            <svg class="arriba__icono" viewBox="0 0 24 24" width="24" height="24">
+              <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor" />
+            </svg>
+          </a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

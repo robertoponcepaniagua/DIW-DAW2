@@ -1,0 +1,11 @@
+// _mixins.scss — 👀 los breakpoints, en un solo sitio (apartado 7.4 de la UD4)
+$bp-md: 48rem; // tablet (768 px): aquí cabe ya el lateral
+$bp-lg: 75rem; // escritorio ancho (1200 px)
+
+// Mobile-first: siempre min-width. Se escribe dentro de la regla: @media (min-width: $bp-md) { … }
+// Alternativa (hace lo mismo): este mixin, @include desde($bp-md) { … }
+@mixin desde($ancho) {
+  @media (min-width: $ancho) {
+    @content;
+  }
+}

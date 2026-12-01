@@ -1,0 +1,22 @@
+// _oferta.scss — ✍️ BLOQUE 3 · La oferta del día en BEM + SASS (apartados 3.1 a 3.5 de la UD5).
+//
+// Antes, en index.html, pon las clases BEM a las dos <article> del lateral (busca ✍️ 3 en el HTML).
+// Después, aquí, UNA sola regla .oferta { … } con todo anidado dentro:
+//   · el bloque .oferta: fondo $color-superficie, borde de 2px solid $color-marca-suave, radio $radius-md, padding $space-md
+//   · &__titulo: sin margen arriba (margin: 0 0 $space-xs)
+//   · &__texto: color $color-suave
+//   · &__precio: en negrita (font-weight: 700) y de color $color-marca
+//   · &__boton: como un botón: padding, radio, color $color-sobre-marca y fondo $color-marca, sin subrayado
+//   · &--destacada: el borde de color $color-acento y el fondo $color-acento-suave (solo lo que CAMBIA)
+//
+//   ➕ Opcional: el botón se oscurece al pasar el ratón (&:hover dentro de &__boton, con $color-texto de fondo)
+//      y, en la oferta destacada, el botón es naranja ($color-acento). Pista: dentro de &--destacada, #{&}__boton…
+//      o mejor: .oferta--destacada .oferta__boton (la única excepción a «una sola clase», apartado 3.5 de la UD5)
+//
+// Reglas: nada de colores escritos a mano (solo tokens $…), nada de etiquetas en los selectores (h3, p, a)
+//         y nada de .oferta__titulo escrito entero: se anida con &__titulo.
+//
+// Comprueba: docker compose run --rm web npm run comprobar 3
+@use "../tokens" as *;
+
+// ✍️ 3 · Escribe aquí la regla .oferta { … }
