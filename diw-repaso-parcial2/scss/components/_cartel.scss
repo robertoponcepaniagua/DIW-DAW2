@@ -3,3 +3,24 @@
 @use "../tokens" as *;
 
 // ✍️ SIN MIRAR 3 · Escribe aquí
+.cartel {
+    padding: $space-md;
+    border-radius: $radius-md;
+    background-color: $color-marca-suave;
+    
+    &__titulo {
+        margin-top: 0px;
+        height: 1rem;
+
+    }
+    
+    &__texto {
+        margin: 0px;
+    }
+
+    &--festivo {
+        background-color: $color-acento-suave;
+        border-left: 6px solid $color-acento;
+    }
+
+}
