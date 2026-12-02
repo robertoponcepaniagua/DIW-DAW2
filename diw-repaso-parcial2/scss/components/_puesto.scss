@@ -15,6 +15,19 @@
   border-radius: $radius-md;
   background: $color-superficie;
   // ✍️ 2b · Escribe aquí el flex de la tarjeta
+  display: flex;
+  flex-direction: column;
+
+  &__cuerpo {
+    // que significa flex 1???
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  &__boton {
+    margin-top: auto;
+  }
 
   &__imagen {
     width: 100%;

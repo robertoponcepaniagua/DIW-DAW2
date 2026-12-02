@@ -7,6 +7,9 @@
   padding: 0;
   list-style: none;
   // ✍️ SIN MIRAR 2 · Escribe aquí
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%),1fr));
+  gap: $space-md;
 }
 
 .productor {
@@ -14,10 +17,16 @@
   border-radius: $radius-md;
   background: $color-superficie;
   // ✍️ SIN MIRAR 2 · Escribe aquí
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $space-md;
 
   &__foto {
     border-radius: $radius-md;
     // ✍️ SIN MIRAR 2 · Escribe aquí
+    width: 6rem;
+    flex-shrink: 0;
   }
 
   &__texto {

@@ -16,4 +16,7 @@
   padding: 0;
   list-style: none;
   // ✍️ 2a · Escribe aquí la rejilla (tres líneas)
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  gap: $space-lg;
 }
