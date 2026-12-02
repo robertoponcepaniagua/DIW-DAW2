@@ -13,7 +13,8 @@
           <!-- ✍️ 5c · El logo SÍ dice algo: es el nombre del mercado, y además es el único contenido del enlace.
                Ponle role="img" y, como PRIMER hijo, un <title> con el nombre. ➕ Opcional: dale un id al <title>
                y enlázalo desde el <svg> con aria-labelledby. -->
-          <svg class="cabecera__marca" viewBox="0 0 240 56" width="240" height="56">
+          <svg class="cabecera__marca" viewBox="0 0 240 56" width="240" height="56" role="img" aria-labelledby="logo-titulo">
+            <title id="logo-titulo">La Plaza</title>
             <path d="M4 22h48l-4 10H8z" fill="#fff" />
             <path d="M8 18h40l4 4H4z" fill="#e07a1f" />
             <rect x="10" y="32" width="36" height="18" rx="2" fill="#fff" />
@@ -35,14 +36,18 @@
                - el <img> de respaldo en JPG (el de 960), con width y height (el original mide 1440 × 720)
                  y un alt que diga lo que se ve. Las imágenes ya están en public/img/ (se piden como /img/…).
                ⚠️ Es la primera imagen de la página: nada de loading="lazy" en ella. -->
-        <img src="/img/plaza-1440.jpg" alt="imagen" />
+        <picture class="portada">
+          <source sizes="(min-width: 48rem) 70vw, 100vw" type="image/avif" srcset="/img/plaza-480.avif 480w, /img/plaza-960.avif 960w , /img/plaza-1440.avif 1440w">
+          <source sizes="(min-width: 48rem) 70vw, 100vw" type="image/webp" srcset="/img/plaza-480.webp 480w, /img/plaza-960.webp 960w , /img/plaza-1440.webp 1440w">
+          <img src="/img/plaza-960.jpg" width="1440" height="720" alt="Una plaza con puestos de comida" />
+        </picture>
 
         <h1>Producto fresco, a dos calles de tu casa</h1>
         <p>Treinta puestos de toda la vida bajo el mismo techo: fruta de la vega, pescado de la lonja de esta mañana y el
           pan que sale del horno a las siete.</p>
         <!-- ✍️ 5b · El reloj es solo adorno: el texto de al lado ya lo dice todo. Que el lector de pantalla lo salte. -->
         <p class="abierto">
-          <svg class="abierto__icono" viewBox="0 0 24 24" width="24" height="24">
+          <svg class="abierto__icono" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
             <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" />
             <path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
           </svg>
