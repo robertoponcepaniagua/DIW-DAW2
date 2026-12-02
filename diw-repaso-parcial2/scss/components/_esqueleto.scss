@@ -18,19 +18,49 @@
 @use "../tokens" as *;
 @use "../mixins" as *;
 
-.plaza {
-  min-height: 100dvh;
-  // ✍️ 1 · Escribe aquí el grid y el mapa del móvil, y debajo la media query con el mapa de dos columnas
-}
-
-.principal {
+.cabecera {
   padding: $space-md;
-  // ✍️ 1 · su grid-area
+  grid-area: cabecera;
 }
 
 .lateral {
   padding: $space-md;
-  // ✍️ 1 · su grid-area
+  grid-area: lateral;
+}
+
+.principal {
+  padding: $space-md;
+  grid-area: principal;
+}
+
+.pie {
+  padding: $space-md;
+  grid-area: pie;
+}
+
+.plaza {
+  min-height: 100dvh;
+  // ✍️ 1 · Escribe aquí el grid y el mapa del móvil, y debajo la media query con el mapa de dos columnas
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: 
+  "cabecera"
+  "lateral"
+  "principal"
+  "pie";
+
+  @media (min-width: $bp-md) {
+    grid-template-columns:  1fr 18rem;
+    grid-template-areas: 
+    "cabecera cabecera"
+    "principal lateral"
+    "pie pie";
+  }
+
+  @media (min-width: $bp-lg) {
+    max-width: 75rem;
+    margin-inline: auto;
+  }
 }
 
 // ✍️ 1 · y la grid-area de .cabecera y de .pie (aquí mismo: una regla para cada uno)

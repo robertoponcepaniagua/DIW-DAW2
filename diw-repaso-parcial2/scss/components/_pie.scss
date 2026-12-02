@@ -3,8 +3,32 @@
 @use "../mixins" as *;
 
 .pie {
+  &__contacto {
+    grid-area: contacto;
+  }
+
+  &__horario {
+    grid-area: horario;
+  }
+
+  &__redes {
+    grid-area: redes;
+  }
   padding: $space-md;
   color: $color-suave;
   font-size: 0.875rem;
   // ✍️ SIN MIRAR 1 · Escribe aquí
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: 
+  "horario" 
+  "contacto"
+  "redes";
+
+  @media (min-width: $bp-lg) {
+    // Estilos desde escritorio
+    grid-template-columns: 2fr 2fr 1fr;
+    grid-template-areas: 
+    "contacto horario redes";
+  }
 }
